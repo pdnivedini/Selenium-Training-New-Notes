@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dd16f7f4-6183-445e-9016-c9b99ce470d0" name="Changes" comment="" />
+    <list default="true" id="dd16f7f4-6183-445e-9016-c9b99ce470d0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CheckGit.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/learning_git.py" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,67 +35,68 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python tests.Python tests for DDT_Marker.test_login.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for Test_Basics.test_logout.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests for test_Markers.test_signup.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in DDT_Marker.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_1login.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_Basics.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_Markers.py.executor&quot;: &quot;Debug&quot;,
-    &quot;Python tests.Python tests in test_basics.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python tests.Python tests in test_login.py.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ActionChains.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Action_Methods.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Alerts.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Calendar_Handling.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Excel_Data.executor&quot;: &quot;Run&quot;,
-    &quot;Python.File_Upload_Popup.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Getter_Methods.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Iframes (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.Iframes.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Listboxes_Dropdowns.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Location_Size_Method.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Login (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.Login.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Read_Excel.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Reading_Excel.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Reading_Tables.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Register.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Synchronization.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Test1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Validation_Methods.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Window_Handling.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Writing_Excel.executor&quot;: &quot;Run&quot;,
-    &quot;Python._1_id.executor&quot;: &quot;Run&quot;,
-    &quot;Python._2_name.executor&quot;: &quot;Run&quot;,
-    &quot;Python._3_classname.executor&quot;: &quot;Run&quot;,
-    &quot;Python._4_tagname.executor&quot;: &quot;Run&quot;,
-    &quot;Python._5_linktext.executor&quot;: &quot;Run&quot;,
-    &quot;Python._7_cssselector.executor&quot;: &quot;Run&quot;,
-    &quot;Python._8_Xpath.executor&quot;: &quot;Run&quot;,
-    &quot;Python._8_xpath.executor&quot;: &quot;Run&quot;,
-    &quot;Python._pydev_execfile.executor&quot;: &quot;Run&quot;,
-    &quot;Python.alerts_.executor&quot;: &quot;Run&quot;,
-    &quot;Python.basics.executor&quot;: &quot;Run&quot;,
-    &quot;Python.calender_handling.executor&quot;: &quot;Run&quot;,
-    &quot;Python.find_elements.executor&quot;: &quot;Run&quot;,
-    &quot;Python.frames_.executor&quot;: &quot;Run&quot;,
-    &quot;Python.iframes.executor&quot;: &quot;Run&quot;,
-    &quot;Python.launching_application.executor&quot;: &quot;Run&quot;,
-    &quot;Python.linktext.executor&quot;: &quot;Run&quot;,
-    &quot;Python.listboxes_dropdowns.executor&quot;: &quot;Run&quot;,
-    &quot;Python.login (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.login.executor&quot;: &quot;Run&quot;,
-    &quot;Python.read_excel.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;7a65fe44&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.Python tests for DDT_Marker.test_login.executor": "Run",
+    "Python tests.Python tests for Test_Basics.test_logout.executor": "Run",
+    "Python tests.Python tests for test_Markers.test_signup.executor": "Run",
+    "Python tests.Python tests in DDT_Marker.py.executor": "Run",
+    "Python tests.Python tests in test_1login.py.executor": "Run",
+    "Python tests.Python tests in test_Basics.py.executor": "Run",
+    "Python tests.Python tests in test_Markers.py.executor": "Debug",
+    "Python tests.Python tests in test_basics.py.executor": "Run",
+    "Python tests.Python tests in test_login.py.executor": "Run",
+    "Python.ActionChains.executor": "Run",
+    "Python.Action_Methods.executor": "Run",
+    "Python.Alerts.executor": "Run",
+    "Python.Calendar_Handling.executor": "Run",
+    "Python.Excel_Data.executor": "Run",
+    "Python.File_Upload_Popup.executor": "Run",
+    "Python.Getter_Methods.executor": "Run",
+    "Python.Iframes (1).executor": "Run",
+    "Python.Iframes.executor": "Run",
+    "Python.Listboxes_Dropdowns.executor": "Run",
+    "Python.Location_Size_Method.executor": "Run",
+    "Python.Login (1).executor": "Run",
+    "Python.Login.executor": "Run",
+    "Python.Practice.executor": "Run",
+    "Python.Read_Excel.executor": "Run",
+    "Python.Reading_Excel.executor": "Run",
+    "Python.Reading_Tables.executor": "Run",
+    "Python.Register.executor": "Run",
+    "Python.Synchronization.executor": "Run",
+    "Python.Test1.executor": "Run",
+    "Python.Validation_Methods.executor": "Run",
+    "Python.Window_Handling.executor": "Run",
+    "Python.Writing_Excel.executor": "Run",
+    "Python._1_id.executor": "Run",
+    "Python._2_name.executor": "Run",
+    "Python._3_classname.executor": "Run",
+    "Python._4_tagname.executor": "Run",
+    "Python._5_linktext.executor": "Run",
+    "Python._7_cssselector.executor": "Run",
+    "Python._8_Xpath.executor": "Run",
+    "Python._8_xpath.executor": "Run",
+    "Python._pydev_execfile.executor": "Run",
+    "Python.alerts_.executor": "Run",
+    "Python.basics.executor": "Run",
+    "Python.calender_handling.executor": "Run",
+    "Python.find_elements.executor": "Run",
+    "Python.frames_.executor": "Run",
+    "Python.iframes.executor": "Run",
+    "Python.launching_application.executor": "Run",
+    "Python.linktext.executor": "Run",
+    "Python.listboxes_dropdowns.executor": "Run",
+    "Python.login (1).executor": "Run",
+    "Python.login.executor": "Run",
+    "Python.read_excel.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/user/PycharmProjects/Selenium_Training",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\user\PycharmProjects\Selenium_Training\pythonProject\DDT" />
@@ -100,28 +105,6 @@
     </key>
   </component>
   <component name="RunManager" selected="Python.login (1)">
-    <configuration name="Iframes" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="pythonProject" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/training" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/training/Iframes.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="listboxes_dropdowns" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythonProject" />
       <option name="ENV_FILES" value="" />
@@ -206,7 +189,6 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.login (1)" />
-        <item itemvalue="Python.Iframes" />
         <item itemvalue="Python.listboxes_dropdowns" />
         <item itemvalue="Python.login" />
         <item itemvalue="Python tests.Python tests in login.py" />
@@ -240,19 +222,9 @@
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Class_Notes/_8_xpath.py</url>
-          <line>24</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/training/Locators/_8_Xpath.py</url>
           <line>195</line>
           <option name="timeStamp" value="3" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Class_Notes/_3_classname.py</url>
-          <line>86</line>
-          <option name="timeStamp" value="4" />
         </line-breakpoint>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/training/Locators/find_elements.py</url>
@@ -273,16 +245,6 @@
           <url>file://$PROJECT_DIR$/training/Methods/Action_Methods.py</url>
           <line>39</line>
           <option name="timeStamp" value="9" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Class_Notes/test_basics.py</url>
-          <line>314</line>
-          <option name="timeStamp" value="10" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/Class_Notes/conftest.py</url>
-          <line>36</line>
-          <option name="timeStamp" value="11" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
